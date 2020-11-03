@@ -3,8 +3,8 @@ Our plugin is adding some placeholders using PlaceholderAPI. _(AmazingFishing ve
 ### Global placeholders:
 
     %amazingfishing_tournament_wins_top<position>%
-    %amazingfishing_tournament_played_top1<position>%
-    %amazingfishing_caught_top1<position>%
+    %amazingfishing_tournament_played_top<position>%
+    %amazingfishing_caught_top<position>%
 
 ### Player stats:
 
