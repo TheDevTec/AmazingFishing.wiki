@@ -54,9 +54,34 @@ item:
 <details>
   <summary>Available placeholders</summary>
 
-| %placeholder% | Description |
+| `%placeholder%` | Description |
 | --- | --- |
-| fish_name | Name that is  |
+| `fish_name` | Name specified [here](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#name) |
+| `fihs_type` | `FISH` or `JUNK` |
+| `fish_permission` | Permission that player needs to be able to catch this fish. Not always needed... |
+| `fish_time` | TODO |
+| `fish_weather` | TODO |
+| `fish_cansell` | If this item can be sold. `true` or `false` |
+| `fish_money` | How much base money will player get for this fish. More later..... TODO |
+| `fish_points` | TODO |
+| `fish_xp` | TODO |
+| `fish_isedible` | TODO |
+| `fish_hunger` | TODO |
+| `fish_chance` | Chance specified [here](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#chance) |
+| `fish_chance_final` | Final chance. Recalculated by the plugin. |
+| `fish_weight` | Final item's weight (just for `FISH` type) |
+| `fish_weight_min` | Minimal item's weight (just for `FISH` type) |
+| `fish_weight_max` | Maximal item's weight (just for `FISH` type) |
+| `fish_length` | Final item's length (just for `FISH` type) |
+| `fish_length_min` | Minimal item's length (just for `FISH` type) |
+| `fish_length_max` | Maximal item's length (just for `FISH` type) |
+| `player_name` | Fisher's name |
+| `loc_biome` | Biome where this item was caught |
+| `loc_x` | X coordinate where this item was caught |
+| `loc_y` | Y coordinate where this item was caught |
+| `loc_z` | Z coordinate where this item was caught |
+| `loc_world` | World where this item was caught |
+
 
 </details>
 
