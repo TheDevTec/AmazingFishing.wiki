@@ -42,7 +42,7 @@ name: "&eSomeSickName"
 
 ## Item
 
-This is the item the player receives when catching. All item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but basically you need jsut this:
+This is the item the player receives when catching. All item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but basically you need just this:
 ```yml
 item:
   displayName: "&cItems name"
@@ -82,10 +82,72 @@ item:
 | `loc_z` | Z coordinate where this item was caught |
 | `loc_world` | World where this item was caught |
 
-
 </details>
 
+## Preview item
 
+This is just preview item. Player can see these in _Atlas_ menu. Its mission is to inform the player about this item. What is the cahnce, when it is caught and where can it be caught. All preview item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but basically you need just this:
+
+```yml
+preview:
+  displayName: "%fish_name%"
+  type: "MATERIAL" # You can use different type or you can delete this and plugin will use the 'item' part type
+  lore:
+  - "&7First line"
+```
+
+**TODO PLACEHOLDERS** (but almost the same as `item` placeholders)
+
+## Biomes
+
+You can set an item to be only avalable in specific biomes. Or you can ban item from some biomes.
+
+##### In the file:
+```yml
+# List of BIOMES where fish is located.
+biomes:
+- "MINECRAFT_BIOME"
+# List of BIOMES where fish cannot be located.
+blockedBiomes:
+- "OTHER_MC_BIOME"
+```
+
+## Conditions
+
+Conditions are time and weather conditions. For example fish can be only caught when it's raining and is midnight. Or is just night...
+
+### Time
+
+> Minecraft day is 24000 ticks long. That's 20 real minutes. Source [mc wiki](https://minecraft.fandom.com/wiki/Daylight_cycle)
+
+| `TIME` | Ticks |
+| --- | --- |
+| `ANY` | Any part of the minecraft day |
+| `DAY` | <0; 12000> |
+| `NOON` | <5723; 6277> - Sun is at its peak in 6000 ticks (boundaries 6000 +- 277) |
+| `SUNSET` | <12000; 13000> |
+| `NIGHT` | <13000; 23000> |
+| `SUNRISE` | <23000; 24000> |
+| `MIDNIGHT` | <17843; 18157> - Moon is at its peak in 18000 ticks (boundaries 18000 +- 157) |
+
+### Weather
+
+| `WEATHER` | Description |
+| --- | --- |
+| `ANY` | Any weather |
+| `SUN` |  |
+| `RAIN` | When it's raining or there is a storm |
+| `THUNDERSTORM` |  |
+| `SNOW` | When there is raining there is also a part of the world where is snowing... unnecessary |
+
+##### In the file:
+```yml
+conditions:
+  # Time types: ANY | DAY | SUNSET | NIGHT | SUNRISE | NOON | MIDNIGHT
+  time: ANY
+  # Types:  ANY | SUN | SNOW | RAIN | THUNDERSTORM
+  weather: ANY
+```
 
 
 
