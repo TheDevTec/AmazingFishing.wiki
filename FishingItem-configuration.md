@@ -148,5 +148,34 @@ conditions:
   weather: ANY
 ```
 
+## Messages and commands
 
+These messages or commands will be used  in a certain action. When player catches an item, eats it or sells it.
+
+##### In the file:
+```yml
+# List of messsages that will be send to player when you: catch, eat or sell this fish
+messages:
+  catch: []
+  eat: []
+  sell: []
+    
+# List of commands that will be executed when you: catch, eat or sell this fish
+commands:
+  catch: [] # do not use /
+  eat: []
+  sell: []
+```
+Instead of `[]` you need to write the message or command
+Example:
+```yml
+messages:
+  catch:
+  - "Youcaught this item"
+  - "CONGRATS!!"
+commands:
+  catch: "say Single command"
+  eat:
+  - "say First command"
+  - "say OMG even more commands!"
 
