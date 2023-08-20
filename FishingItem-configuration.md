@@ -1,6 +1,5 @@
-# FishingItem
 
-> What is FIshingItem?
+> What is FishingItem?
 
 FishingItem is a catchable item. It can be a fish or some other item, it's up to you how you set up this plugin. **All FishingItems are located in `plugin/AmazingFishing/Fish` folder.** Each item has its own _.yml_ file.
 
