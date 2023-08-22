@@ -204,7 +204,6 @@ The only purpose of this is to calculate weight, money, experience and points. Y
 
 Weight is calculated for each caught `FISH` item. Fishes length is generated randomly and from that plugin will calculate the weight. The default equation is using [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to ensure the final weight is between min and max bounds. **Plugin is not checking if the calculated weight is between bounds.**
 
-
 ##### In the file:
 ```yml
 calculator:
@@ -217,4 +216,25 @@ calculator:
   points: "(%weight% * %points%) * %bonus%"
 ```
 > `JUNK` items do not need a `weight` calculator 😼 
+
+## Weight & length
+
+These settings are for `FISH` items and `FISH` items only. **YOU NEED THEM.** This is what distinguishes `FISH` and `JUNK`. It's simple. `min` and `max` bounds. Length is generated randomly and weight is calculated.
+
+##### In the file:
+```yml
+# Fish weight
+weight:
+  max: 45.5
+  min: 5.5
+
+# Fish length
+length:
+  max: 80.7
+  min: 8.7
+```
+
+## Tides Treasure
+
+
 
