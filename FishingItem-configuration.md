@@ -183,10 +183,38 @@ commands:
 
 ## Shop
 
+Here you can enable selling certain items. All `JUNK` items need to be enabled in the `.yml` file. `FISH` items are enabled by default.
+_Points_ are special plugin currency. Players can use them to buy plugin-related stuff. You can disable this in `Config.yml`.
+
+##### In the file:
+```yml
+# Shop options
+shop:
+  sell: true # If this fish can be sold in a plugin shop. JUNK items are disabled by default.
+  money: 5.5 # Base money that will be used when calculating money from selling this item
+  points: 5.5
+  xp: 10.5
+```
+
+## Calculator
+
+The only purpose of this is to calculate weight, money, experience and points. You can edit equations for each item.
+
+### Weight
+
+Weight is calculated for each caught `FISH` item. Fishes length is generated randomly and from that plugin will calculate the weight. The default equation is using [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to ensure the final weight is between min and max bounds. **Plugin is not checking if the calculated weight is between bounds.**
 
 
-
-
-
-
+##### In the file:
+```yml
+calculator:
+  # For weight calculation I would suggest using 'Linear interpolation'
+  # (yes you can edit this but we are not checking if the final weight is inside min and max bounds)
+  # %fish_length% is generated length
+  weight: "((%fish_weight_max% - %fish_weight_min%) / (%fish_length_max% - %fish_length_min%)) * %fish_length% + %fish_weight_min%"
+  money: "(%weight% * %money%) * %bonus%"
+  exps: "(%weight% * %experiences%) * %bonus%"
+  points: "(%weight% * %points%) * %bonus%"
+```
+> `JUNK` items do not need a `weight` calculator 😼 
 
