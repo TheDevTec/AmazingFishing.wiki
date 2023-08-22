@@ -236,5 +236,13 @@ length:
 
 ## Tides Treasure
 
+Here you can specially set the bonus for the `FISH` when the fish is today's bonus fish. You do not need to set these. Globall values are in the `Config.yml` file.
 
-
+##### In the file:
+```yml
+tidesTreasure:
+  money: 1.2
+  points: 1.2
+  exps: 1.2
+  exps_catch: 1.2
+```
