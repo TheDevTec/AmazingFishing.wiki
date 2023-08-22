@@ -1,11 +1,11 @@
 
 > What is FishingItem?
 
-FishingItem is a catchable item. It can be a fish or some other item, it's up to you how you set up this plugin. **All FishingItems are located in `plugin/AmazingFishing/Fish` folder.** Each item has its own _.yml_ file.
+FishingItem is a catchable item. It can be a fish or some other item, it's up to you how you set up this plugin. **All FishingItems are located in the `plugin/AmazingFishing/Fish` folder.** Each item has its own _.yml_ file.
 
 # Configuration
 
-There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#type) of items. `FISH` and `JUNK` item. There are some differences between them. We will first explain the common settings here.
+There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#type) of items. `FISH` and `JUNK` items. There are some differences between them. We will first explain the common settings here.
 You can follow these steps:
 * `FISH`
   * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#type)
@@ -14,7 +14,7 @@ You can follow these steps:
 
 ## Type
 
-There are two item types. Fist one is `FISH` and the other one is `JUNK`. You can think of it as a `FISH` is regular fish item with weight and length. And `JUNK` is some random item from the water (like normal mc).
+There are two item types. The first one is `FISH` and the other one is `JUNK`. You can think of it as a `FISH` is a regular fish item with weight and length. And `JUNK` is some random item from the water (like normal mc).
 
 ##### In the file:
 ```yml
@@ -23,7 +23,7 @@ type: "TYPE" # FISH or JUNK type
 
 ## Chance
 
-This is a number, usually from 0 up to 100, that determines the chance of catching a fish. **The sum of all chances does NOT have to be up to 100!** The sum usually cahnges depending on the situation. You can enable some fish in some biomes and disable them in other one. The plugin itself recalculates the odds ratio so that the sum is 100 (you can then display the new chances).
+This is a number, usually from 0 up to 100, that determines the chance of catching a fish. **The sum of all chances does NOT have to be up to 100!** The sum usually changes depending on the situation. You can enable some fish in some biomes and disable them in other ones. The plugin itself recalculates the odds ratio so that the sum is 100 (you can then display the new chances).
 
 ##### In the file:
 ```yml
@@ -32,7 +32,7 @@ chance: 49.2
 
 ## Name
 
-The displayed name of that item. You can use colors here.
+The displayed name of that item. You can use colours here.
 
 ##### In the file:
 ```yml
@@ -41,7 +41,7 @@ name: "&eSomeSickName"
 
 ## Item
 
-This is the item the player receives when catching. All item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but basically you need just this:
+This is the item the player receives when catching. All item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but you need just this:
 ```yml
 item:
   displayName: "&cItems name"
@@ -57,11 +57,11 @@ item:
 | --- | --- |
 | `fish_name` | Name specified [here](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#name) |
 | `fihs_type` | `FISH` or `JUNK` |
-| `fish_permission` | Permission that player needs to be able to catch this fish. Not always needed... |
+| `fish_permission` | Permission that the player needs to be able to catch this fish. Not always needed... |
 | `fish_time` | TODO |
 | `fish_weather` | TODO |
 | `fish_cansell` | If this item can be sold. `true` or `false` |
-| `fish_money` | How much base money will player get for this fish. More later..... TODO |
+| `fish_money` | How much base money will the player get for this fish. More later..... TODO |
 | `fish_points` | TODO |
 | `fish_xp` | TODO |
 | `fish_isedible` | TODO |
@@ -85,12 +85,12 @@ item:
 
 ## Preview item
 
-This is just preview item. Player can see these in _Atlas_ menu. Its mission is to inform the player about this item. What is the cahnce, when it is caught and where can it be caught. All preview item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but basically you need just this:
+This is just a preview item. Players can see these in the _Atlas_ menu. Its mission is to inform the player about this item. What is the chance, of when it is caught and where can it be caught. All preview item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but you need just this:
 
 ```yml
 preview:
   displayName: "%fish_name%"
-  type: "MATERIAL" # You can use different type or you can delete this and plugin will use the 'item' part type
+  type: "MATERIAL" # You can use a different type or you can delete this and the plugin will use the 'item' part type
   lore:
   - "&7First line"
 ```
@@ -99,7 +99,7 @@ preview:
 
 ## Biomes
 
-You can set an item to be only avalable in specific biomes. Or you can ban item from some biomes.
+You can set an item to be only available in specific biomes. Or you can ban items from some biomes.
 
 ##### In the file:
 ```yml
@@ -113,7 +113,7 @@ blockedBiomes:
 
 ## Conditions
 
-Conditions are time and weather conditions. For example fish can be only caught when it's raining and is midnight. Or is just night...
+Conditions are time and weather conditions. For example, fish can be only caught when it's raining and is midnight. Or is just night...
 
 ### Time
 
@@ -121,7 +121,7 @@ Conditions are time and weather conditions. For example fish can be only caught 
 
 | `TIME` | Ticks |
 | --- | --- |
-| `ANY` | Any part of the minecraft day |
+| `ANY` | Any part of the Minecraft day |
 | `DAY` | <0; 12000> |
 | `NOON` | <5723; 6277> - Sun is at its peak in 6000 ticks (boundaries 6000 +- 277) |
 | `SUNSET` | <12000; 13000> |
@@ -137,7 +137,7 @@ Conditions are time and weather conditions. For example fish can be only caught 
 | `SUN` |  |
 | `RAIN` | When it's raining or there is a storm |
 | `THUNDERSTORM` |  |
-| `SNOW` | When there is raining there is also a part of the world where is snowing... unnecessary |
+| `SNOW` | When there is rain there is also a part of the world where is snowing... unnecessary |
 
 ##### In the file:
 ```yml
@@ -150,11 +150,11 @@ conditions:
 
 ## Messages and commands
 
-These messages or commands will be used  in a certain action. When player catches an item, eats it or sells it.
+These messages or commands will be used in a certain action. When a player catches an item, eats it or sells it.
 
 ##### In the file:
 ```yml
-# List of messsages that will be send to player when you: catch, eat or sell this fish
+# List of messages that will be sent to the player when you: catch, eat or sell this fish
 messages:
   catch: []
   eat: []
@@ -166,16 +166,27 @@ commands:
   eat: []
   sell: []
 ```
-Instead of `[]` you need to write the message or command
+> Instead of `[]` you need to write the message or command
+
 Example:
 ```yml
 messages:
   catch:
-  - "Youcaught this item"
+  - "You caught this item"
   - "CONGRATS!!"
 commands:
   catch: "say Single command"
   eat:
   - "say First command"
   - "say OMG even more commands!"
+```
+
+## Shop
+
+
+
+
+
+
+
 
