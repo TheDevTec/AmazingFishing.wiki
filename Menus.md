@@ -55,7 +55,7 @@ If there are placeholders that for each player looks different (different values
 perPlayer: false
 ```
 
-
+***
 
 ## Items
 
@@ -98,9 +98,13 @@ If the player needs special permission to be able to see this item in the menu.
 
 
 
+***
+
 ## Buttons
 
 Buttons are special items. These items already have been attached to some action. There are four buttons: `back`, `close`, `next` and `previous` button.
+
+**All the buttons will be the same as from the `main.yml` menu unless they are specified separately (in each menu's .yml file).**
 
 <details>
 <summary>All in one</summary>
