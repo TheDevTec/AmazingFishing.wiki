@@ -1,0 +1,61 @@
+> Menus?
+
+All menus are fully editable. You can enable them, edit size, edit items and more... All menu files are in the `plugin/AmazingFishing/Fish` folder.
+After executing the `/fish` command  `main` menu is opened. The main menu serves as a signpost. From here you can open all menus. Or players can use the`/fish open <menu>` command. *Sell menu has own command `/fish sell`.
+
+# Configuration
+
+## Basics
+
+### Enable
+You can disable the menu. The menu won't be loaded and cannot be opened even by admins. 
+
+##### In the file:
+```yml
+enabled: true # Or false
+```
+
+### Permission
+If you add this player then need specific permission to be able to open the menu.
+
+##### In the file:
+```yml
+permission: "amazingfishing.menu"
+```
+
+### Size
+Size of the menu. Sizes: 53, 44, 35, 26, 17, 8.
+<details>
+<summary>All sizes</summary>
+
+![obrazek](https://github.com/TheDevTec/AmazingFishing/assets/57571924/225a2254-bea3-4228-a6ac-433719a741a9)
+
+</details>
+
+##### In the file:
+```yml
+size: 53
+```
+
+### Title
+Here you can edit the menu's title. You can use colours here.
+
+##### In the file:
+```yml
+title: "&3&lFish items"
+```
+
+### Per Player
+If there are placeholders that for each player looks different (different values) then you need to enable this setting. This is reloading items for each player again when opening the menu. If items don't contain any placeholders, you can turn this off. 
+
+##### In the file:
+```yml
+perPlayer: false
+```
+
+## Items
+Items here have slightly different configurations than Fishing items. You can use [ItemMaker](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) to set the appearance of the item. But you also need to specify the item's position in the menu and some special settings.
+
+
+
+
