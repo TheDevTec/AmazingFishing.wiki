@@ -55,6 +55,8 @@ If there are placeholders that for each player looks different (different values
 perPlayer: false
 ```
 
+
+
 ## Items
 
 Items here have slightly different configurations than Fishing items. You can use [ItemMaker](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) to set the appearance of the item. But you also need to specify the item's position in the menu and some special settings.
@@ -96,4 +98,103 @@ If the player needs special permission to be able to see this item in the menu.
 
 
 
+## Buttons
 
+Buttons are special items. These items already have been attached to some action. There are four buttons: `back`, `close`, `next` and `previous` button.
+
+<details>
+<summary>All in one</summary>
+
+```yml
+buttons:
+  # Back button
+  back:
+    position: 45
+    type: BARRIER
+    displayName: "&cBack"
+  # Close button
+  close:
+    # Yes 'back' and 'close' buttons are in the same position. The plugin will do the rest :D
+    # and yes you can change that if you want to
+    position: 45
+    type: BARRIER
+    displayName: "&4&lClose"
+    sound: "BLOCK_BARREL_CLOSE"
+  # Next page button
+  next:
+    position: 51
+    displayName: "&aNext"
+    type: "PLAYER_HEAD"
+    head:
+      type: "VALUES"
+      owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZmNTVmMWIzMmMzNDM1YWMxYWIzZTVlNTM1YzUwYjUyNzI4NWRhNzE2ZTU0ZmU3MDFjOWI1OTM1MmFmYzFjIn19fQ=="
+  # Previous page button
+  previous:
+    position: 47
+    displayName: "&cPrevious"
+    type: "PLAYER_HEAD"
+    head:
+      type: "VALUES"
+      owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc2OGVkYzI4ODUzYzQyNDRkYmM2ZWViNjNiZDQ5ZWQ1NjhjYTIyYTg1MmEwYTU3OGIyZjJmOWZhYmU3MCJ9fX0="
+```
+
+</details>
+
+
+### Back
+It's not hard to know what this button is doing. It opens a previous menu if there is one.
+
+##### In the file:
+```yml
+# This example is from the main.yml file
+buttons:
+  back:
+    position: 45
+    type: BARRIER
+    displayName: "&cBack"
+```
+
+### Close
+This button closes the menu.
+
+##### In the file:
+```yml
+# This example is from the main.yml file
+buttons:
+  close:
+    position: 45
+    type: BARRIER
+    displayName: "&4&lClose"
+    sound: "BLOCK_BARREL_CLOSE"
+```
+
+### Next
+This button opens the next page.
+
+##### In the file:
+
+```yml
+# This example is from the main.yml file
+buttons:
+  next:
+   position: 51
+    displayName: "&aNext"
+    type: "PLAYER_HEAD"
+    head:
+      type: "VALUES"
+      owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmZmNTVmMWIzMmMzNDM1YWMxYWIzZTVlNTM1YzUwYjUyNzI4NWRhNzE2ZTU0ZmU3MDFjOWI1OTM1MmFmYzFjIn19fQ=="
+```
+### Previous
+
+##### In the file:
+```yml
+# This example is from the main.yml file
+buttons:
+  previous:
+    position: 47
+    displayName: "&cPrevious"
+    type: "PLAYER_HEAD"
+    head:
+      type: "VALUES"
+      owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc2OGVkYzI4ODUzYzQyNDRkYmM2ZWViNjNiZDQ5ZWQ1NjhjYTIyYTg1MmEwYTU3OGIyZjJmOWZhYmU3MCJ9fX0="
+```
