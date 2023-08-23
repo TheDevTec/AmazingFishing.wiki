@@ -54,7 +54,42 @@ perPlayer: false
 ```
 
 ## Items
+
 Items here have slightly different configurations than Fishing items. You can use [ItemMaker](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) to set the appearance of the item. But you also need to specify the item's position in the menu and some special settings.
+
+> The difference between `item` and `button` is that buttons already have an action assigned.
+
+##### In the file:
+> This example is from the main.yml menu
+```yml
+items:
+  <item>:
+    position: 11
+    displayName: "&bIndex of fish"
+    type: PAPER
+    lore:
+    - "&fOpens menu where you can find a list of all fishes"
+    - ""
+    - "&7Click to open"
+    # Special:
+    opens: "index"
+    sound: "BLOCK_BARREL_OPEN" # this is default sound :D
+    permission: "amazingfishing.menu.index"
+```
+
+### Special
+
+#### `opens`
+Here you specify what menu this item should open when clicked. 
+
+#### `sound`
+Here you specify what sound this item should play to the player when clicked. 
+
+#### `permission`
+If the player needs special permission to be able to see this item in the menu.
+
+
+
 
 
 
