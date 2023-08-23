@@ -5,6 +5,8 @@ After executing the `/fish` command  `main` menu is opened. The main menu serves
 
 # Configuration
 
+> Please do not change the names of already existing files. Some files have attached special things and for example `index_fish.yml` will not work after changing the file name. 😄 
+
 ## Basics
 
 ### Enable
@@ -88,6 +90,7 @@ Here you specify what sound this item should play to the player when clicked.
 #### `permission`
 If the player needs special permission to be able to see this item in the menu.
 
+> Some menus don't need any items. For example `index_fish` and `index_junk` do not need any items to work properly. In these menus, you can see a list of all enabled `FISH` and `JUNK` items.
 
 
 
