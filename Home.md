@@ -13,8 +13,8 @@ AmazingFishing is a versatile and dynamic plugin designed to enhance the fishing
 
 # Configuration
 
-* [Fishing items configuration](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration)
-* Menus configuration
+* [Fishing items configuration](./wiki/FishingItem-configuration)
+* [Menu configuration](./wiki/Menus)
 * TODO....
 
 ### Discord
