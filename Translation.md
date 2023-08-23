@@ -12,6 +12,10 @@ Currently translated into two languages. You can create translation to your lang
 
 You can use *English* translation ([`en.yml`](https://github.com/TheDevTec/AmazingFishing/blob/ce5baa0b05cd1be7b60821524d9ade1a1c6e0daf/resources/Translations/en.yml)) as a template. You then need to go to [Translations folder](https://github.com/TheDevTec/AmazingFishing/tree/ce5baa0b05cd1be7b60821524d9ade1a1c6e0daf/resources/Translations) here on GitHub.
 
+### Fork this repository
+
+![obrazek](https://github.com/TheDevTec/AmazingFishing/assets/57571924/76897239-f9ba-42ab-ac48-bac556a7f828)
+
 ### Create a new file
 > The file type must be `.yml` and the name should represent the language.
 
