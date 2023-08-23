@@ -10,7 +10,7 @@ Currently translated into two languages. You can create translation to your lang
 
 ## Creating a new translation
 
-You can use *English* translation (`en.yml`) as a template. You then need to go to [Translations folder](https://github.com/TheDevTec/AmazingFishing/tree/remaster/resources/Translations) here on GitHub.
+You can use *English* translation ([`en.yml`](https://github.com/TheDevTec/AmazingFishing/blob/ce5baa0b05cd1be7b60821524d9ade1a1c6e0daf/resources/Translations/en.yml)) as a template. You then need to go to [Translations folder](https://github.com/TheDevTec/AmazingFishing/tree/remaster/resources/Translations) here on GitHub.
 
 ### Create a new file
 > The file type must be `.yml` and the name should represent the language.
