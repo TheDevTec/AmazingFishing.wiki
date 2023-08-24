@@ -8,7 +8,23 @@ Currently translated into two languages. You can create translations to your lan
 
 You can translate all messages from the `plugins/AmazingFishing/Translations` folder. You can use the [`en.yml`](https://github.com/TheDevTec/AmazingFishing/blob/remaster/resources/Translations/en.yml) translation as a template and create your translation file. You need to change the `translation_file` setting in `Config.yml`.
 
-## Item translation
+## Menu translation
+
+### Title translation
+
+You can translate GUi titles. Just do:
+```yml
+# This item is from the main.yml menu
+title:
+  # English title translation
+  en: "Fishing menu"
+  # Czech title translation
+  cs: "Rybářské menu"
+```
+
+If you then change the `translation_file` setting in `Config.yml` to **cs**, the Czech title translation will be used.
+
+### Item translation
 
 You can translate menu items. You can even create different items for each language.
 If you want to translate an item into more than one language, you need to separate everything related to the appearance of the item into different sections (by language).
