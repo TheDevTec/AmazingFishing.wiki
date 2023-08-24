@@ -17,7 +17,9 @@ If you want you do not need to use `POINTS` as plugin currency. The plugin can a
 
 ## Tides treasure
 
-More about this feature [here](../wiki/TidesTreasure).
+The "Tides Treasure" feature offers an exciting way to reward players during their fishing endeavors. With this feature, every day brings the chance of a unique catch that grants players a special bonus upon selling. As administrators, you have the power to tailor this experience to suit your server's gameplay.
+
+You can find more about this feature on [Tides Treasure](../wiki/Tides-Treasure) wiki page.
 
 
 
