@@ -18,6 +18,7 @@ AmazingFishing is a versatile and dynamic plugin designed to enhance the fishing
   * [Basics](./Menus#basics)
   * [Items](./Menus#items)
   * [Buttons](./Menus#buttons)
+* [Translation](../wiki/Translation)
 * TODO....
 
 ### Discord
