@@ -2,3 +2,4 @@
 * Configuration
   * [Fishing items](./FishingItem-configuration)
   * [Menus](../wiki/Menus)
+  * [Translation](../wiki/Translation)
