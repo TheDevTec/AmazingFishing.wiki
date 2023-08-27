@@ -1,3 +1,36 @@
+> Our plugin is using [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) for global placeholders
+
+
+## Player statistics
+
+### Stats
+
+```
+%amazingfishing_stats_<action>%
+%amazingfishing_<FISH TYPE>_<action>%
+%amazingfishing_stats_<FISH TYPE>_<fish file>_<action>%
+```
+
+#### action
+Represents what the player had to do with the item for the new action to count
+* caught - Gets count of items that player caught
+* sold - Gets count of items that the player sold
+* ate
+
+
+
+
+
+
+
+
+
+
+
+
+<details>
+<summary>Version 3.5 and newer</summary>
+
 Our plugin is adding some placeholders using PlaceholderAPI. _(AmazingFishing version 3.5 and newer)_
 
 ### Global placeholders:
@@ -25,3 +58,5 @@ Our plugin is adding some placeholders using PlaceholderAPI. _(AmazingFishing ve
 `%amazingfishing_player_tournaments_top<position: 1-4>%` -> Number of placements in a tournament (at a certain position) 
 
 `%amazingfishing_player_tournaments_played%` -> Number of played tournaments
+
+</details>
