@@ -4,3 +4,4 @@
   * [Menus](../wiki/Menus)
   * [Translation](../wiki/Translation)
   * [Config](../wiki/Config)
+* [Placeholders](../wiki/Placeholders)
