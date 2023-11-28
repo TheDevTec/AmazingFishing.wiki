@@ -9,7 +9,7 @@ There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FishingIt
 You can follow these steps:
 * `FISH`
   * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
-  * Specify a catch [chance](./wiki/FishingItem-configuration#chance)
+  * Specify a catch [chance](./FishingItem-configuration#chance)
   * Specify a unique item [name](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
   * Create a special catch [item](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) that player's will obtain
   * You can set a [preview item](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) that will be only visible in Index menu
