@@ -5,12 +5,12 @@ FishingItem is a catchable item. It can be a fish or some other item, it's up to
 
 # Configuration
 
-There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#type) of items. `FISH` and `JUNK` items. There are some differences between them. We will first explain the common settings here.
+There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItem-configuration#type) of items. `FISH` and `JUNK` items. There are some differences between them. We will first explain the common settings here.
 You can follow these steps:
 * `FISH`
-  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#type)
+  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItem-configuration#type)
 * `JUNK`
-  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItems-configuration#type)
+  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItem-configuration#type)
 
 ## Type
 
