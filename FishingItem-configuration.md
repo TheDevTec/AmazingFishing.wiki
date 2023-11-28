@@ -12,17 +12,26 @@ You can follow these steps:
   * Specify a catch [chance](./FishingItem-configuration#chance)
   * Specify a unique item [name](./FishingItem-configuration#name)
   * Create a special catch [item](./FishingItem-configuration#item) that player's will obtain
-  * You can set a [preview item](./FishingItem-configuration#preview-item) that will be only visible in Index menu
-  * You can specify in which [biomes](./FishingItem-configuration#biomes) this fish can be caught
-  * You can also set a [conditions](./FishingItem-configuration#conditions) for this fish
-  * [Messages and commands](./FishingItem-configuration#messages-and-commands)
-  * Set for how much can this item be sold in [shop](./FishingItem-configuration#shop) section
-  * Edit how the plugin is calculating weight, money, points and other things in [calculator](./FishingItem-configuration#calculator) section
-  * Set limits for [weight and length](./FishingItem-configuration#weight--length)
-  * Set special bonuses for [Tide's treasure](./FishingItem-configuration#tides-treasure)
-  * [Eat](./FishingItem-configuration#eat) (*not implemented yet*)
+  * You can set a [preview item](./FishingItem-configuration#preview-item) that will be only visible in Index menu. *(not necessary)*
+  * You can specify in which [biomes](./FishingItem-configuration#biomes) this fish can be caught. *(not necessary)*
+  * You can also set a [conditions](./FishingItem-configuration#conditions) for this fish. *(not necessary)*
+  * [Messages and commands](./FishingItem-configuration#messages-and-commands). *(not necessary)*
+  * Set for how much this item can be sold in [shop](./FishingItem-configuration#shop) section. *(not necessary)*
+  * Edit how the plugin is calculating weight, money, points and other things in [calculator](./FishingItem-configuration#calculator) section. *(not necessary)*
+  * Set limits for [weight and length](./FishingItem-configuration#weight--length). *(not necessary)*
+  * Set special bonuses for [Tide's treasure](./FishingItem-configuration#tides-treasure). *(not necessary)*
+  * [Eat](./FishingItem-configuration#eat) (*not implemented yet*). *(not necessary)*
 * `JUNK`
   * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * Specify a catch [chance](./FishingItem-configuration#chance)
+  * Specify a unique item [name](./FishingItem-configuration#name)
+  * Create a special catch [item](./FishingItem-configuration#item) that player's will obtain
+  * You can set a [preview item](./FishingItem-configuration#preview-item) that will be only visible in Index menu. *(not necessary)*
+  * You can specify in which [biomes](./FishingItem-configuration#biomes) this junk can be caught. *(not necessary)*
+  * You can also set a [conditions](./FishingItem-configuration#conditions) for this junk. *(not necessary)*
+  * [Messages and commands](./FishingItem-configuration#messages-and-commands). *(not necessary)*
+  * Set for how much this item can be sold in [shop](./FishingItem-configuration#shop) section. *(not necessary)*
+  * Edit how the plugin is calculating money, points and other things in [calculator](./FishingItem-configuration#calculator) section. *(not necessary)*
 
 ## Type
 
@@ -53,7 +62,7 @@ name: "&eSomeSickName"
 
 ## Item
 
-This is the item the player receives when catching. All item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker) but you need just this:
+This is the item the player receives when catching. All item configuration options can be found [here](https://github.com/TheDevTec/TheAPI/wiki/ItemMaker).But the main things are:
 ```yml
 item:
   displayName: "&cItems name"
