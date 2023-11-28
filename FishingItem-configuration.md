@@ -16,9 +16,10 @@ You can follow these steps:
   * You can specify in which [biomes](./FishingItem-configuration#biomes) this fish can be caught
   * You can also set a [conditions](./FishingItem-configuration#conditions) for this fish
   * [Messages and commands](./FishingItem-configuration#messages-and-commands)
-  * [Shop](./FishingItem-configuration#shop)
-  * [Calculator](./FishingItem-configuration#calculator)
-  * [Tide's treasure](./FishingItem-configuration#tides-treasure)
+  * Set for how much can this item be sold in [shop](./FishingItem-configuration#shop) section
+  * Edit how the plugin is calculating weight, money, points and other things in [calculator](./FishingItem-configuration#calculator) section
+  * Set limits for [weight and length](./FishingItem-configuration#weight--length)
+  * Set special bonuses for [Tide's treasure](./FishingItem-configuration#tides-treasure)
   * [Eat](./FishingItem-configuration#eat) (*not implemented yet*)
 * `JUNK`
   * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
@@ -197,6 +198,8 @@ commands:
 Here you can enable selling certain items. All `JUNK` items need to be enabled in the `.yml` file. `FISH` items are enabled by default.
 _Points_ are special plugin currency. Players can use them to buy plugin-related stuff. You can disable this in `Config.yml`.
 
+** This is not for how much a specific item can be sold! This is used in the calculator and the final value can be different**
+
 ##### In the file:
 ```yml
 # Shop options
@@ -213,7 +216,7 @@ The only purpose of this is to calculate weight, money, experience and points. Y
 
 ### Weight
 
-Weight is calculated for each caught `FISH` item. Fishes length is generated randomly and from that plugin will calculate the weight. The default equation is using [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to ensure the final weight is between min and max bounds. **Plugin is not checking if the calculated weight is between bounds.**
+Weight is calculated for each caught `FISH` item. Fishes length is generated randomly and from that plugin will calculate the weight. The default equation is using [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to ensure the final weight is between min and max bounds. **The plugin is not checking if the calculated weight is between bounds.**
 
 ##### In the file:
 ```yml
@@ -248,6 +251,7 @@ length:
 ## Tides Treasure
 
 Here you can specially set the bonus for the `FISH` when the fish is today's bonus fish. You do not need to set these. Global values are in the `Config.yml` file.
+> You can find more about Tides Treasure [here](../wiki/Tides-Treasure)
 
 ##### In the file:
 ```yml
