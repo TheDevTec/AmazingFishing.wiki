@@ -5,12 +5,23 @@ FishingItem is a catchable item. It can be a fish or some other item, it's up to
 
 # Configuration
 
-There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItem-configuration#type) of items. `FISH` and `JUNK` items. There are some differences between them. We will first explain the common settings here.
+There are two [types](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) of items. `FISH` and `JUNK` items. There are some differences between them. We will first explain the common settings here.
 You can follow these steps:
 * `FISH`
-  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItem-configuration#type)
+  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * Specify a catch [chance](./wiki/FishingItem-configuration#chance)
+  * Specify a unique item [name](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * Create a special catch [item](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) that player's will obtain
+  * You can set a [preview item](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) that will be only visible in Index menu
+  * You can specify in which [biomes](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) this fish can be caught
+  * You can also set a [conditions](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type) for this fish
+  * [Messages and commands](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * [Shop](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * [Calculator](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * [Tide's treasure](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
+  * Eat (*not implemented yet*)
 * `JUNK`
-  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FsihingItem-configuration#type)
+  * [Type](https://github.com/TheDevTec/AmazingFishing/wiki/FishingItem-configuration#type)
 
 ## Type
 
