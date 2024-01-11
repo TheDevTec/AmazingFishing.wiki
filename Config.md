@@ -2,7 +2,7 @@
 
 ## Translation
 
-You can translate almost everything in this plugin. You can create your translation and use it for messages. More in[Translation page](../wiki/Translation).
+You can translate almost everything in this plugin. You can create your translation and use it for messages. More in [Translation page](../wiki/Translation).
 
 ## Fishing points
 
