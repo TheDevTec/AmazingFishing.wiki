@@ -216,5 +216,98 @@ If you looked in the `index_fish.yml` file you may have noticed a special settin
 * index_pufferfish
 * index_tropical
 
+> In this example you can find all the new items with new menu that they are opening.
+<details>
+<summary>index.yml</summary>
 
+```YAML
+# If this GUI should be enabled. If not, this GUI won't be loaded and you won't be able to acces it event if you are admin :D
+enabled: true
+
+# Permission that player needs to be able to open this menu
+permission: "amazingfishing.menu"
+
+# GUI size (53, 44, 35, 26, 17, 8)
+size: 26
+
+# GUI title
+title: "Select type"
+
+# If the menu is different for each player then enable this setting.
+# If there are placeholders that for each player looks different (different values) then enable this setting.
+# This is basically reloading items for each player again and again...
+#   If items don't contain any placeholders then you can disable this. Better gui loading time.
+perPlayer: false
+# And yes, plugin will check permission even though this function is turned off.
+
+items:
+  junk:
+    position: 9
+    displayName: "&aJunk items"
+    type: EMERALD
+    lore:
+    - "&fOpens menu where you can find all available &aJunk items"
+    - "&7Junk items -> Items that are not fishes :D"
+    - ""
+    - "&7Click to open"
+    opens: "index_junk"
+  fish_cod:
+    position: 11
+    displayName: "&3Fish COD items"
+    type: COD
+    lore:
+    - "&fOpens menu where you can find all available &bFish COD items"
+    - ""
+    - "&7Click to open"
+    opens: "index_cod"
+  fish_salmon:
+    position: 13
+    displayName: "&3Fish SALMONitems"
+    type: SALMON
+    lore:
+    - "&fOpens menu where you can find all available &bFish SALMONitems"
+    - ""
+    - "&7Click to open"
+    opens: "index_salmon"
+  fish_pufferfish:
+    position: 15
+    displayName: "&3Fish PUFFERFISH items"
+    type: PUFFERFISH
+    lore:
+    - "&fOpens menu where you can find all available &bFish PUFFERFISH items"
+    - ""
+    - "&7Click to open"
+    opens: "index_pufferfish"
+  fish_tropical:
+    position: 17
+    displayName: "&3Fish TROPICAL_FISH items"
+    type: TROPICAL_FISH
+    lore:
+    - "&fOpens menu where you can find all available &bFish TROPICAL_FISH items"
+    - ""
+    - "&7Click to open"
+    opens: "index_tropical"
+
+# These special buttons are loaded and used differently...
+buttons:
+  # If you edit these items in main.yml they will be applyed in all other menus (in-game).
+  #  Yes you can add each item to each menu if you want.
+  # IMPORTANT NOTE: If you change size of other guis you also need to edit these "special" buttons
+  # Back button
+  back:
+    position: 18
+    type: BARRIER
+    displayName: "&cBack"
+  # Close button
+  close:
+    # yes 'back' and 'close' buttons are on the same possition -> plugin will do the rest :D
+    # and yes you can change that if you want to
+    position: 18
+    type: BARRIER
+    displayName: "&4&lClose"
+    sound: "BLOCK_BARREL_CLOSE"
+
+```
+
+</details>
 
