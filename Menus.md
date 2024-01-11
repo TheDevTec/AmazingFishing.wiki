@@ -84,7 +84,7 @@ items:
 ### Special
 
 #### `opens`
-Here you specify what menu this item should open when clicked. 
+Here you specify what menu this item should open when clicked. The file name is also the name of the menu (without the *.yml* part)
 
 #### `sound`
 Here you specify what sound this item should play to the player when clicked. 
