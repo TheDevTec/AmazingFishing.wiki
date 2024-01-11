@@ -216,7 +216,8 @@ If you looked in the `index_fish.yml` file you may have noticed a special settin
 * index_pufferfish
 * index_tropical
 
-> In this example you can find all the new items with new menu that they are opening.
+**In this example you can find all the new items with the new menu that they are opening:**
+
 <details>
 <summary>index.yml</summary>
 
