@@ -40,7 +40,7 @@ size: 53
 ```
 
 ### Title
-Here you can edit the menu's title. You can use colours here.
+Here you can edit the menu's title. You can use colors here.
 
 ##### In the file:
 ```yml
@@ -48,7 +48,7 @@ title: "&3&lFish items"
 ```
 
 ### Per Player
-If there are placeholders that for each player looks different (different values) then you need to enable this setting. This is reloading items for each player again when opening the menu. If items don't contain any placeholders, you can turn this off. 
+If there are placeholders for each player looks different (different values) then you need to enable this setting. This is reloading items for each player again when opening the menu. If items don't contain any placeholders, you can turn this off. 
 
 ##### In the file:
 ```yml
@@ -202,3 +202,19 @@ buttons:
       type: "VALUES"
       owner: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjc2OGVkYzI4ODUzYzQyNDRkYmM2ZWViNjNiZDQ5ZWQ1NjhjYTIyYTg1MmEwYTU3OGIyZjJmOWZhYmU3MCJ9fX0="
 ```
+
+
+# Specialities
+
+## Index menu
+
+If you looked in the `index_fish.yml` file you may have noticed a special setting: `perFishType`. If you enable this, the plugin will create new 4 additional menus. All these menus will use `index_fish.yml` as a template. Menus will be created for each type of fish (`COD`, `PUFFERFISH`, `SALMON`, `TROPICAL_FISH`). So when a player opens this special menu dedicated to `COD` fish, then there will be only cod fish items.
+
+#### New menus:
+* index_cod
+* index_salmon
+* index_pufferfish
+* index_tropical
+
+
+
